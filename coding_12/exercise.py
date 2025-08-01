@@ -1,8 +1,11 @@
 #function to check user's guess against actual answer
 from random import randint
 from art import logo
+
 EASY_LEVEL_TURNS = 10
 HARD_LEVEL_TURNS = 5
+
+# print(logo)
 def check_answer(guess, answer,turns):
     if guess > answer:
         print("Too high")
